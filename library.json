@@ -1,0 +1,28 @@
+{
+  "name": "EspHondaCanBus",
+  "version": "1.0.0",
+  "description": "ESP32 / ESP32-C3 TWAI CAN Bus (SN65HVD230) reader and ESP-NOW RAW bridge library.",
+  "keywords": [
+    "esp32",
+    "esp32-c3",
+    "can-bus",
+    "twai",
+    "sn65hvd230",
+    "honda",
+    "esp-now",
+    "telemetry"
+  ],
+  "authors": [
+    {
+      "name": "mvtcode",
+      "maintainer": true
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mvtcode/EspHondaCanBus.git"
+  },
+  "license": "MIT",
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}
